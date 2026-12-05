@@ -52,8 +52,6 @@
 | 2023.05 – 2024.06 | IDP Lab (Intelligent Data Processing) 학부연구생 · 심전도 기반 운전자 식별 연구 |
 | 2022.03 – 2026.02 | 조선대학교 인공지능공학전공 졸업 |
 
-**Certificates** · NAVER Cloud Platform Certified Associate (2025.08) · C++ A형
-
 ## Tech Stack
 
 **Language**<br>
